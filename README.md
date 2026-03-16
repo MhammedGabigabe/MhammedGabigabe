@@ -22,4 +22,4 @@
 - Projets Full-Stack avec PHP
 
 ## 📫 Contact
-- LinkedIn : [(ton lien LinkedIn)](https://www.linkedin.com/in/mhammed-gabigabe/)
+- LinkedIn : www.linkedin.com/in/mhammed-gabigabe
