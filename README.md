@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋 I'm Mhammed
 
-<!--
-**MhammedGabigabe/MhammedGabigabe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Développeur Web Full-Stack Junior  
+🚀 Apprenant à YouCode – UM6P  
+🌍 Maroc  
 
-Here are some ideas to get you started:
+## 🛠️ Technologies
+- PHP
+- Laravel
+- JavaScript
+- React
+- MySQL
+- PostgreSql
+- Java
+- Spring MVC
+- HTML5
+- CSS3
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Actuellement
+- Développement Web avec Laravel
+- Création d’API avec Spring Boot
+- Projets Full-Stack
+
+## 📫 Contact
+- LinkedIn : [(ton lien LinkedIn)](https://www.linkedin.com/in/mhammed-gabigabe/)
