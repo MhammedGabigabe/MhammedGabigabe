@@ -6,15 +6,18 @@
 
 ## 🛠️ Technologies
 - PHP
+- JAVA
 - Laravel
 - JavaScript
-- React
+- React js
 - MySQL
 - PostgreSql
-- Java
 - Spring MVC
 - HTML5
 - CSS3
+- Tailwind CSS
+- Git & GitHub
+- Agile
 
 ## 📚 Actuellement
 - Développement d'application Web avec Laravel
