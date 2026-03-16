@@ -17,9 +17,9 @@
 - CSS3
 
 ## 📚 Actuellement
-- Développement Web avec Laravel
-- Création d’API avec Spring Boot
-- Projets Full-Stack
+- Développement d'application Web avec Laravel
+- Création d’API REST avec Laravel (Laravel Sanctum)
+- Projets Full-Stack avec PHP
 
 ## 📫 Contact
 - LinkedIn : [(ton lien LinkedIn)](https://www.linkedin.com/in/mhammed-gabigabe/)
